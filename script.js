@@ -1,4 +1,5 @@
 console.log("Scriptfilen är ansluten!");
+
 // Variabel 1: Checkboxen
 const checkBox = document.getElementById("divStyle");
 
@@ -25,24 +26,17 @@ checkBox.addEventListener("change", function () {
     const colorField = document.getElementById("color");
     const contentField = document.getElementById("content");
 
-    // Sätt färg
     box.style.backgroundColor = colorField.value;
-
-    // Sätt text
     box.textContent = contentField.value;
 });
 
 // Eventlyssnare till knappen
-// removeButton.addEventListener("click", function () {
-    // box.textContent = "";
-    // box.style.backgroundColor = "white";
-
-    // textFields[0].value = "";
-    // textFields[1].value = "";
-
-    // checkBox.checked = false;
-
-// Eventlyssnare till knappen
 removeButton.addEventListener("click", function () {
-    box.remove();
+    box.textContent = "";
+    box.style.backgroundColor = "white";
+
+    textFields[0].value = "";
+    textFields[1].value = "";
+
+    checkBox.checked = false;
 });
