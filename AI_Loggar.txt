@@ -1,0 +1,61 @@
+AI-verktyg: ChatGPT
+
+Prompt:
+Vad är skillnaden mellan input och change för textfält?
+
+Svar:
+input triggas varje gång användaren skriver ett tecken.
+change triggas när användaren lämnar fältet efter en ändring.
+
+Användning:
+Informationen användes för att välja lämplig eventtyp för textfältens eventlyssnare.
+
+---
+
+Prompt:
+Vad innehåller event.target?
+
+Svar:
+event.target är det HTML-element som utlöste eventet.
+
+Användning:
+Användes för att identifiera vilket textfält som genererade eventet i den fördefinierade funktionen.
+
+---
+
+Prompt:
+Kan du ge exempel på olika DOM-funktioner för att hämta HTML-element?
+
+Svar:
+Exempel är:
+getElementById()
+getElementsByClassName()
+querySelector()
+querySelectorAll()
+
+Hur det användes:
+Informationen hjälpte oss att uppfylla kravet att använda olika DOM-funktioner för de fyra variablerna i Uppgift 4.
+
+---
+
+Prompt:
+Hur ändrar man bakgrundsfärg på ett div-element med JavaScript?
+
+Svar:
+Man kan använda egenskapen:
+element.style.backgroundColor = färg;
+
+Hur det användes:
+Vi använde detta i checkboxens eventlyssnare för att sätta div-elementets bakgrundsfärg till färgen som användaren skrivit i textfältet med id color.
+
+---
+
+Prompt:
+Hur tar man bort ett HTML-element från DOM-trädet?
+
+Svar:
+Ett element kan tas bort med metoden:
+element.remove();
+
+Hur det användes:
+Vi använde metoden remove() i knappens click-event för att ta bort div-elementet från DOM-trädet enligt uppgiftens krav.
